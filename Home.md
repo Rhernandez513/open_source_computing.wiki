@@ -10,6 +10,7 @@ Open Search is an open source web application geared toward simplifying, streaml
 [transcript of video]
 
 <h2>How can I contribute to Open Search?</h2>
+[TBD]
 
 <h2>Future goals of Open Search:</h2>
 [TBD]
