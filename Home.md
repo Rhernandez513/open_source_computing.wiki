@@ -8,5 +8,6 @@
 
 <h2>Font Used:</h2>
 
-[Open Sans](https://fonts.google.com/specimen/Open+Sans)
-[Arimo](https://fonts.google.com/specimen/Arimo)
+*[Open Sans](https://fonts.google.com/specimen/Open+Sans)
+
+*[Arimo](https://fonts.google.com/specimen/Arimo)
