@@ -15,3 +15,11 @@
 * [Open Sans](https://fonts.google.com/specimen/Open+Sans)
 
 * [Arimo](https://fonts.google.com/specimen/Arimo)
+
+<h3>Colors:</h3>
+
+* #009df6
+
+* #fbc800
+
+* #cae3fa
