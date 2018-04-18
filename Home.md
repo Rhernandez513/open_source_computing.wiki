@@ -7,8 +7,8 @@
 [TBD]
 
 <h2>Font Used:</h2>
-Arimo- Google Fonts
-Open Sans- Google Fonts
+* Arimo- Google Fonts
+* Open Sans- Google Fonts
 
-(https://fonts.google.com/specimen/Arimo)
-(https://fonts.google.com/specimen/Open+Sans)
+* (https://fonts.google.com/specimen/Arimo)
+* (https://fonts.google.com/specimen/Open+Sans)
