@@ -7,6 +7,6 @@
 [TBD]
 
 <h2>Font Used:</h2>
-*[Arimo](https://fonts.google.com/specimen/Arimo)
+[Arimo](https://fonts.google.com/specimen/Arimo)
 
-*[Open Sans](https://fonts.google.com/specimen/Open+Sans)
+[Open Sans](https://fonts.google.com/specimen/Open+Sans)
