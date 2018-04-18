@@ -9,3 +9,6 @@
 <h2>Font Used:</h2>
 Arimo- Google Fonts
 (https://fonts.google.com/specimen/Arimo)
+
+Open Sans- Google Fonts
+(https://fonts.google.com/specimen/Open+Sans?selection.family=Open+Sans)
